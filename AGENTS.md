@@ -1,0 +1,1 @@
+Keep receipt messages concise.
